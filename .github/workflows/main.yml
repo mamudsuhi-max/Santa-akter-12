@@ -1,0 +1,16 @@
+# Exported from Render on 2026-12-09T09:05:48Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: Santa-akter-12
+      runtime: node
+      repo: https://github.com/mamudsuhi-max/Santa-akter-12
+      plan: free
+      region: singapore
+      buildCommand: install
+      startCommand: start
+      autoDeployTrigger: commit
